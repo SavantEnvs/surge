@@ -1,0 +1,9 @@
+project: savantenvs/surge
+target: fuzz-wt
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-wt/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_wt
+    libfuzzer: true
+    timeout: 10

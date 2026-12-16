@@ -1,0 +1,9 @@
+project: savantenvs/surge
+target: fuzz-modpreset
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-modpreset/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_modpreset
+    libfuzzer: true
+    timeout: 10
